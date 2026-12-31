@@ -1,0 +1,26 @@
+﻿{
+    "character":  "Pokemon Trainer Red",
+    "design":  "FireRed/LeafGreen overworld",
+    "frame_size":  "96x96",
+    "frames_per_animation_direction":  4,
+    "directions":  [
+                       "downright",
+                       "right",
+                       "upright",
+                       "down",
+                       "downleft",
+                       "left",
+                       "upleft",
+                       "up"
+                   ],
+    "animations":  [
+                       "idle",
+                       "walk",
+                       "attack",
+                       "catch"
+                   ],
+    "total_frames":  128,
+    "transparent_background":  true,
+    "source":  "pret/pokefirered official game decompilation graphics",
+    "notes":  "Idle and walk preserve official frames. Diagonal and action frames are locally derived for this non-commercial university project. Catch is a PokÃ© Ball throw sequence."
+}
